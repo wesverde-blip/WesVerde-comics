@@ -18,39 +18,30 @@ const series = [
   }
 ];
 
-const latestContainer = document.querySelector("#latest-comic");
-const archiveContainer = document.querySelector("#comic-archive");
+const episodeList = document.querySelector("#episode-list");
 
 function makeComicImage(comic) {
   const image = document.createElement("img");
   image.src = new URL(comic.image, document.currentScript.src).href;
   image.alt = comic.alt;
   image.loading = "lazy";
+  image.decoding = "async";
   return image;
 }
 
 const comics = series.flatMap((item) => item.comics.map((comic) => ({ ...comic, series: item.title, seriesNumber: item.number })));
 
-if (comics.length > 0) {
-  const latest = comics[comics.length - 1];
-  const figure = document.createElement("figure");
-  figure.append(makeComicImage(latest));
-  const caption = document.createElement("figcaption");
-  caption.textContent = `${latest.series} · ${latest.seriesNumber} · ${latest.title}`;
-  figure.append(caption);
-  latestContainer.replaceChildren(figure);
-
-  const cards = comics.map((comic) => {
+if (episodeList && comics.length > 0) {
+  const episodes = comics.map((comic) => {
     const article = document.createElement("article");
-    article.className = "archive-card";
-    const link = document.createElement("a");
-    link.href = new URL(comic.image, document.currentScript.src).href;
-    link.setAttribute("aria-label", `Open ${comic.title}`);
-    link.append(makeComicImage(comic));
-    const title = document.createElement("h3");
-    title.textContent = `${comic.series} · ${comic.title}`;
-    article.append(link, title);
+    article.className = "episode-page";
+
+    const heading = document.createElement("h2");
+    heading.textContent = comic.title;
+
+    article.append(heading, makeComicImage(comic));
     return article;
   });
-  archiveContainer.replaceChildren(...cards);
+
+  episodeList.replaceChildren(...episodes);
 }
