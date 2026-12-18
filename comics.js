@@ -23,7 +23,7 @@ const archiveContainer = document.querySelector("#comic-archive");
 
 function makeComicImage(comic) {
   const image = document.createElement("img");
-  image.src = comic.image;
+  image.src = new URL(comic.image, document.currentScript.src).href;
   image.alt = comic.alt;
   image.loading = "lazy";
   return image;
@@ -44,7 +44,7 @@ if (comics.length > 0) {
     const article = document.createElement("article");
     article.className = "archive-card";
     const link = document.createElement("a");
-    link.href = comic.image;
+    link.href = new URL(comic.image, document.currentScript.src).href;
     link.setAttribute("aria-label", `Open ${comic.title}`);
     link.append(makeComicImage(comic));
     const title = document.createElement("h3");

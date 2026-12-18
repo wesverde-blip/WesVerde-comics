@@ -4,7 +4,11 @@ A small, responsive static site for publishing the Wes Verde webcomic. It uses p
 
 ## Sidebangs and Heartbreak
 
-Comic pages live under `comics/sidebangs-and-heartbreak/`. Update `comics.js` to add episodes to the series archive.
+The home page links to `sidebangs-and-heartbreak/`, which contains the latest comic and archive. Comic pages live under `comics/sidebangs-and-heartbreak/`. Update `comics.js` to add episodes to the series archive.
+
+## Home page
+
+The root `index.html` is a series selector linking to Sgt Verde and Sidebangs and Heartbreak.
 
 ## Sgt Verde: Zombie Slayer
 
