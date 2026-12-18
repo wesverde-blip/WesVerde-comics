@@ -2,13 +2,13 @@
 
 A small, responsive static site for publishing the Wes Verde webcomic. It uses plain HTML, CSS, and JavaScript—no build tools or dependencies.
 
-## Add a comic
+## Sidebangs and Heartbreak
 
-1. Export a comic page as a web-friendly PNG, JPEG, or WebP image under a series folder inside `comics/`.
-2. Open `comics.js` and add an episode to the matching series, with a title, image path, and alt text.
-3. Commit the image and `comics.js` changes to the `main` branch. GitHub Pages will publish the update automatically.
+Comic pages live under `comics/sidebangs-and-heartbreak/`. Update `comics.js` to add episodes to the series archive.
 
-The first episode in `series` is displayed as the latest comic; all episodes appear in the archive. Keep image paths relative to the repository root.
+## Sgt Verde: Zombie Slayer
+
+The home page links to `sgt-verde/`, which lists all four series. Each series has its own page and displays episodes vertically in reading order. To add an episode, put its image in `comics/sgt-verde/series-N/` and add the filename to the matching list in `sgt-verde/series.js`. Episode numbers are read from filenames such as `ep23_title.jpg` or `sgt_verde_407.jpg`.
 
 ## Hosting
 
