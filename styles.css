@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --ink: #24231f;
-  --muted: #6d685d;
+  --ink: #1d281d;
+  --muted: #596456;
   --paper: #f6f0df;
   --card: #fffdf7;
-  --accent: #c34e35;
-  --line: #ded5c2;
+  --accent: #35613b;
+  --line: #cbd4c5;
   font-family: Georgia, "Times New Roman", serif;
 }
 
@@ -14,7 +14,14 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(rgba(246, 240, 223, .76), rgba(246, 240, 223, .82)),
+    url("images/series-background.png");
+  background-position: center top;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 a { color: inherit; }
 .site-header {
