@@ -4,7 +4,7 @@ A small, responsive static site for publishing the Wes Verde webcomic. It uses p
 
 ## Sidebangs and Heartbreak
 
-The home page links to `sidebangs-and-heartbreak/`, which contains the latest comic and archive. Comic pages live under `comics/sidebangs-and-heartbreak/`. Update `comics.js` to add episodes to the series archive.
+The home page links to `sidebangs-and-heartbreak/`, which lists the series. Series 1 is complete and its episodes are displayed in order at `sidebangs-and-heartbreak/series-1/`. Series 2 is in progress at `sidebangs-and-heartbreak/series-2/`. Add its pages under `comics/sidebangs-and-heartbreak/series-2/` and add them to the Series 2 reader.
 
 ## Home page
 

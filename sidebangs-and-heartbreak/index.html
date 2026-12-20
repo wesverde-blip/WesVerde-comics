@@ -3,11 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Read Sidebangs and Heartbreak, Series 1.">
+  <meta name="description" content="Choose a series of Sidebangs and Heartbreak to read.">
   <meta name="theme-color" content="#f6f0df">
   <title>Sidebangs and Heartbreak · Wes Verde Comics</title>
   <link rel="stylesheet" href="../styles.css">
-  <script src="../comics.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -22,15 +21,26 @@
     <section class="intro" aria-labelledby="page-title">
       <p class="eyebrow">A Wes Verde comic · Series 1</p>
       <h1 id="page-title">Sidebangs and Heartbreak</h1>
-      <p class="intro-copy">Read all 10 episodes in order.</p>
+      <p class="intro-copy">Choose a series to read.</p>
     </section>
 
-    <section class="archive-section" aria-labelledby="episodes-title">
+    <section class="archive-section" aria-labelledby="series-title">
       <div class="section-heading">
-        <p class="eyebrow">Series 1 · Read in order</p>
-        <h2 id="episodes-title">Episodes</h2>
+        <p class="eyebrow">The story so far</p>
+        <h2 id="series-title">Series</h2>
       </div>
-      <div id="episode-list" class="episode-list" aria-live="polite"></div>
+      <div class="series-list">
+        <a class="series-card" href="series-1/">
+          <span class="series-link-title">Series 1</span>
+          <span class="series-status">Complete · 10 episodes</span>
+          <span class="series-link-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="series-card" href="series-2/">
+          <span class="series-link-title">Series 2</span>
+          <span class="series-status">In progress · 1 episode</span>
+          <span class="series-link-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
     </section>
   </main>
 
