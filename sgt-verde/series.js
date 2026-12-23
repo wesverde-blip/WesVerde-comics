@@ -92,7 +92,8 @@ const episodeFiles = {
     "sgt_verde_404.jpg",
     "sgt_verde_405.jpg",
     "sgt_verde_406.jpg",
-    "sgt_verde_407.jpg"
+    "sgt_verde_407.jpg",
+    "sgt_verde_408.jpg"
   ]
 };
 
